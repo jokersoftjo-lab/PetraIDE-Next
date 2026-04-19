@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+# DLL / EXE
+*.dll
+*.exe
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
